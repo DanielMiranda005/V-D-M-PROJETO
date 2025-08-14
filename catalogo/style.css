@@ -1,0 +1,224 @@
+header ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #020053;
+}
+
+header li {
+    float: left;
+}
+
+header li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 7px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+header li a:hover {
+    background-color: #1969ff;
+}
+
+.container {
+    position: absolute;
+    top: 9.7%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 130px;
+    margin: 0 auto;
+    background-color: #020053;
+    color: white;
+    text-align: center;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 4px;
+
+}
+
+input {
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 245px;
+    padding: 12px 12px;
+    margin: 5px 10px;
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+
+
+
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 34px;
+    margin-top: 180px;
+}
+
+
+.maincontent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+
+.car-list {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.carro {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+
+    height: 200;
+    transition: .35s;
+    cursor: pointer;
+}
+
+
+
+
+.car-list:hover> :not(:hover) {
+    opacity: .4;
+    transform: scale(0.9);
+}
+
+.carro img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover
+}
+
+.carro h3 {
+    font-size: 24px;
+    color: #333;
+}
+
+.carro button {
+    background-color: #020053;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+}
+
+.carro button:hover {
+
+ color: #007BFF;
+}
+
+.carro a {
+    display: block;
+    margin-top: 10px;
+    color: #020053;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.carro a:hover {
+    text-decoration: underline;
+    color: #3498db;
+}
+
+.carro img {
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.carro:hover img {
+    transform: scale(1.05);
+}
+
+.footer {
+    background-color: #020053;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.footer .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.footer .links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.footer .links li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.footer .links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer .links a:hover {
+    color: #007BFF;
+}
+
+.footer .contato {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: color 0.3s ease;
+}
+
+.footer .contato:hover {
+    color: #007BFF;
+}
+
+.footer i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.arrumando {
+    margin-top: 40px;
+}

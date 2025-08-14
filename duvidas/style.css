@@ -1,0 +1,155 @@
+html {
+    height: 100%;
+}
+
+
+
+header ul {
+
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #020053;
+}
+
+header li {
+    float: left;
+}
+
+header li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 7px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+header li a:hover {
+    background-color: #1969ff;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.main-content {
+    margin-top: 20px;
+    flex: 1;
+}
+
+
+.faq {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.faq h2 {
+    font-size: 24px;
+    color: #2C3E50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.questoes {
+    margin-bottom: 20px;
+}
+
+.questoes h3 {
+    font-size: 20px;
+    color: #34495E;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.questoes h3:hover {
+    color: #020053;
+}
+
+.questoes p {
+    font-size: 16px;
+    color: #7F8C8D;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.footer {
+    background-color: #020053;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.footer .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.footer .links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.footer .links li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.footer .links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer .links a:hover {
+    color: #007BFF;
+}
+
+.footer .contato {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: color 0.3s ease;
+}
+
+.footer .contato:hover {
+    color: #007BFF;
+}
+
+.footer i {
+    font-size: 20px;
+    margin-right: 10px;
+}
